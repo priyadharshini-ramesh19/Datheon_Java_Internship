@@ -1,7 +1,7 @@
 # Student Grade Management System (Java OOP)
 
 ## Project Overview
-The Student Grade Management System is a Java console application that manages student details and subject marks. It demonstrates Object-Oriented Programming (OOP), Java Collections, and input validation.
+The Student Grade Management System is a Java console application that manages student details and subject marks. It demonstrates Object-Oriented Programming (OOP), Java Collection, and input validation.
 
 ## Features
 - Add students with unique IDs
