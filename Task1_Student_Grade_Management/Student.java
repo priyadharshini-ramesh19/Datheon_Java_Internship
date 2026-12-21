@@ -1,7 +1,6 @@
 
 import java.util.HashMap;
 import java.util.Map;
-
 public class Student {
     private int id;// stores st id
     private String name; //st name 
