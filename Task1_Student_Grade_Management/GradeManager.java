@@ -38,7 +38,6 @@ public class GradeManager{
     System.out.println(
         "------------------------------------------------------------------------------------------"
     );
-
     for (Student student : students) {
         System.out.printf(
             "%-10d %-20s %-30s %-10.2f %-10.2f%n",
